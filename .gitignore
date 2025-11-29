@@ -1,0 +1,6 @@
+.direnv
+dist-newstyle
+*.csv
+*.zip
+*.xls
+**/.DS_Store
